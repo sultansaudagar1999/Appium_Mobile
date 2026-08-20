@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(& \"C:\\\\Users\\\\sulta\\\\PycharmProjects\\\\Appium_Mobile\\\\.venv\\\\Scripts\\\\pip.exe\" install pytest-html==4.1.1)",
+      "Read(//d/Define_Labs/iOS_Project/**)",
+      "PowerShell(head -20)"
+    ]
+  }
+}
